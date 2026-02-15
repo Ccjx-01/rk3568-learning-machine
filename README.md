@@ -1,2 +1,2 @@
 # rk3568-learning-machine
-use for learning
+use for learning,for test
